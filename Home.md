@@ -1,1 +1,1 @@
-Welcome to the manh_shiny_latest wiki!
+Welcome to the Manhattan++ shiny app wiki!
